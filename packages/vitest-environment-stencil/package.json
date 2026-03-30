@@ -2,6 +2,7 @@
   "name": "vitest-environment-stencil",
   "version": "1.9.3",
   "description": "Custom Vitest environment for Stencil component testing",
+  "license": "MIT",
   "type": "module",
   "main": "./index.mjs",
   "types": "./index.d.ts",
